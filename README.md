@@ -1,6 +1,6 @@
 # Hi, I'm Rayan 👋
 
-Computer science student at the **University of Ottawa** and full-stack developer, with two software internships. I like building things that are useful, and explaining clearly how well they work.
+Computer science student at the **University of Ottawa** and full-stack developer. I like building things that are useful, and explaining clearly how well they work.
 
 **Open to internships and entry-level software roles.**
 
@@ -29,11 +29,6 @@ A real-time 3D katana that is drawn, swung and sheathed as you scroll. Every sha
 A web application to search, book and manage hotel rooms, built for a database course.
 
 `Java` `JSP` `PostgreSQL` `Tomcat`
-
-## Experience
-
-- **Software Developer Intern, Ciena** (January to April 2025): interactive geospatial visualizations with React and GeoView, for more than 10,000 users.
-- **Software Engineer Intern, The Institute** (January to May 2024): REST APIs with Node.js and Express, tested with Jest and deployed on AWS.
 
 ## Tools
 
